@@ -1,0 +1,8 @@
+# The list of courses for kingo 2: kingo install <name> takes the course
+# at its address, only with the key named here.
+format = 1
+
+[courses.kingo-test]
+title = 'kingo test course'
+address = 'https://huettner.io/kingo-test/kingo-test.kingo'
+key = 'oXLkjwyXQNLfsVS7df4v78YVNGr2mE1uWtacjQzpFOU='
